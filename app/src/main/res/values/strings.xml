@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Expense Tracker</string>
+    <string name="welcome_title">Budget Buddy</string>
+    <string name="welcome_slogan">Track your spending, achieve your goals.</string>
+    <string name="get_started">Get Started</string>
+    <string name="app_logo_description">App Logo</string>
+    <string name="current_balance">Current Balance:</string>
+    <string name="amount_hint">Amount</string>
+    <string name="description_hint">Description</string>
+    <string name="expense">Expense</string>
+    <string name="income">Income</string>
+    <string name="add_transaction">Add Transaction</string>
+    <string name="transaction_history">Transaction History</string>
+    <string name="enter_amount_error">Please enter an amount</string>
+    <string name="enter_description_error">Please enter a description</string>
+</resources>

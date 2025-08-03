@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="colorPrimary">#6200EE</color> <!-- A deep, elegant purple -->
+    <color name="colorPrimaryDark">#3700B3</color>
+    <color name="colorAccent">#03DAC5</color> <!-- A bright, contrasting teal -->
+
+    <!-- Custom Elegant Colors -->
+    <color name="colorBackground">#F5F5F5</color> <!-- Light grey for general background -->
+    <color name="colorSurface">#FFFFFF</color> <!-- White for cards and elevated surfaces -->
+    <color name="colorOnPrimary">#FFFFFF</color> <!-- White text on primary color -->
+    <color name="colorOnSurface">#212121</color> <!-- Dark grey text on surface color -->
+    <color name="colorSubtleText">#757575</color> <!-- Medium grey for secondary text -->
+
+    <!-- Transaction Specific Colors -->
+    <color name="colorIncome">#4CAF50</color> <!-- Green for income -->
+    <color name="colorExpense">#F44336</color> <!-- Red for expense -->
+
+    <!-- Splash Screen Specific Colors -->
+    <color name="splashBackground">#2C3E50</color> <!-- Dark blue-grey for splash -->
+    <color name="splashText">#ECF0F1</color> <!-- Light grey for splash text -->
+    <color name="splashButtonBackground">#3498DB</color> <!-- Bright blue for splash button -->
+    <color name="splashButtonText">#FFFFFF</color>
+</resources>

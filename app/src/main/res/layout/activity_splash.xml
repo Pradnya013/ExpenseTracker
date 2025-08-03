@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="@drawable/image"
+    tools:context=".SplashActivity">
+
+    <!-- App Icon/Logo (Optional: You can replace this with an actual image) -->
+    <ImageView
+        android:layout_width="121dp"
+        android:layout_height="120dp"
+        android:src="@drawable/app_image"
+    android:contentDescription="@string/app_logo_description"
+    android:layout_marginBottom="32dp"
+        android:background="@drawable/image_border"/>
+
+    <!-- Welcome Title -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/welcome_title"
+        android:textColor="@color/splashText"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_gravity="center"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Slogan/Tagline -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/welcome_slogan"
+        android:textColor="@color/splashText"
+        android:textSize="18sp"
+        android:gravity="center"
+        android:paddingStart="32dp"
+        android:paddingEnd="32dp"
+        android:layout_marginBottom="48dp"/>
+
+    <!-- Get Started Button -->
+    <Button
+        android:id="@+id/getStartedButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/get_started"
+        android:textColor="@color/splashButtonText"
+        android:textSize="18sp"
+        android:paddingStart="48dp"
+        android:paddingEnd="48dp"
+        android:paddingTop="12dp"
+        android:paddingBottom="12dp"
+        android:backgroundTint="#000000"
+        android:elevation="8dp"
+        android:stateListAnimator="@null"
+        app:cornerRadius="24dp" />
+
+</LinearLayout>
